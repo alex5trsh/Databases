@@ -17,14 +17,6 @@ namespace Databases
             InitializeComponent();
         }
 
-        private void помещенияBindingNavigatorSaveItem_Click(object sender, EventArgs e)
-        {
-            this.Validate();
-            this.помещенияBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
-
-        }
-
         private void FormPremisesList_Load(object sender, EventArgs e)
         {
             // TODO: данная строка кода позволяет загрузить данные в таблицу "realEstateSaleDataSet.Помещения". При необходимости она может быть перемещена или удалена.
@@ -56,7 +48,7 @@ namespace Databases
             Activate();
         }
 
-        private void premisesBindingNavigatorSaveItem_Click_1(object sender, EventArgs e)
+        private void помещенияBindingNavigatorSaveItem_Click(object sender, EventArgs e)
         {
             try
             {
@@ -91,7 +83,7 @@ namespace Databases
             {
                 id = (int)(((DataRowView)помещенияBindingSource.Current)["ID владельца"]);
             }
-            id = FormClientsList1.ClientsForm.ShowSelectForm(id);
+            id = FormClientsList.ClientsForm.ShowSelectForm(id);
             if (id >= 0)
             {
                 MessageBox.Show(id.ToString());

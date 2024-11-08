@@ -128,14 +128,14 @@
             // bindingNavigatorCountItem
             // 
             this.bindingNavigatorCountItem.Name = "bindingNavigatorCountItem";
-            this.bindingNavigatorCountItem.Size = new System.Drawing.Size(55, 28);
+            this.bindingNavigatorCountItem.Size = new System.Drawing.Size(55, 24);
             this.bindingNavigatorCountItem.Text = "для {0}";
             this.bindingNavigatorCountItem.ToolTipText = "Общее число элементов";
             // 
             // bindingNavigatorSeparator
             // 
             this.bindingNavigatorSeparator.Name = "bindingNavigatorSeparator";
-            this.bindingNavigatorSeparator.Size = new System.Drawing.Size(6, 31);
+            this.bindingNavigatorSeparator.Size = new System.Drawing.Size(6, 27);
             // 
             // bindingNavigatorPositionItem
             // 
@@ -150,23 +150,23 @@
             // bindingNavigatorSeparator1
             // 
             this.bindingNavigatorSeparator1.Name = "bindingNavigatorSeparator1";
-            this.bindingNavigatorSeparator1.Size = new System.Drawing.Size(6, 31);
+            this.bindingNavigatorSeparator1.Size = new System.Drawing.Size(6, 27);
             // 
             // bindingNavigatorSeparator2
             // 
             this.bindingNavigatorSeparator2.Name = "bindingNavigatorSeparator2";
-            this.bindingNavigatorSeparator2.Size = new System.Drawing.Size(6, 31);
+            this.bindingNavigatorSeparator2.Size = new System.Drawing.Size(6, 27);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(6, 31);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(6, 27);
             // 
             // toolStripTextBoxFind1
             // 
             this.toolStripTextBoxFind1.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.toolStripTextBoxFind1.Name = "toolStripTextBoxFind1";
-            this.toolStripTextBoxFind1.Size = new System.Drawing.Size(100, 31);
+            this.toolStripTextBoxFind1.Size = new System.Drawing.Size(100, 27);
             // 
             // Clients1DataGridView
             // 
@@ -263,7 +263,7 @@
             this.bindingNavigatorDeleteItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorDeleteItem.Image")));
             this.bindingNavigatorDeleteItem.Name = "bindingNavigatorDeleteItem";
             this.bindingNavigatorDeleteItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorDeleteItem.Size = new System.Drawing.Size(29, 28);
+            this.bindingNavigatorDeleteItem.Size = new System.Drawing.Size(29, 24);
             this.bindingNavigatorDeleteItem.Text = "Удалить";
             // 
             // bindingNavigatorMoveFirstItem
@@ -272,7 +272,7 @@
             this.bindingNavigatorMoveFirstItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveFirstItem.Image")));
             this.bindingNavigatorMoveFirstItem.Name = "bindingNavigatorMoveFirstItem";
             this.bindingNavigatorMoveFirstItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorMoveFirstItem.Size = new System.Drawing.Size(29, 28);
+            this.bindingNavigatorMoveFirstItem.Size = new System.Drawing.Size(29, 24);
             this.bindingNavigatorMoveFirstItem.Text = "Переместить в начало";
             // 
             // bindingNavigatorMovePreviousItem
@@ -281,7 +281,7 @@
             this.bindingNavigatorMovePreviousItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMovePreviousItem.Image")));
             this.bindingNavigatorMovePreviousItem.Name = "bindingNavigatorMovePreviousItem";
             this.bindingNavigatorMovePreviousItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorMovePreviousItem.Size = new System.Drawing.Size(29, 28);
+            this.bindingNavigatorMovePreviousItem.Size = new System.Drawing.Size(29, 24);
             this.bindingNavigatorMovePreviousItem.Text = "Переместить назад";
             // 
             // bindingNavigatorMoveNextItem
@@ -290,7 +290,7 @@
             this.bindingNavigatorMoveNextItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveNextItem.Image")));
             this.bindingNavigatorMoveNextItem.Name = "bindingNavigatorMoveNextItem";
             this.bindingNavigatorMoveNextItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorMoveNextItem.Size = new System.Drawing.Size(29, 28);
+            this.bindingNavigatorMoveNextItem.Size = new System.Drawing.Size(29, 24);
             this.bindingNavigatorMoveNextItem.Text = "Переместить вперед";
             // 
             // bindingNavigatorMoveLastItem
@@ -299,7 +299,7 @@
             this.bindingNavigatorMoveLastItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveLastItem.Image")));
             this.bindingNavigatorMoveLastItem.Name = "bindingNavigatorMoveLastItem";
             this.bindingNavigatorMoveLastItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorMoveLastItem.Size = new System.Drawing.Size(29, 28);
+            this.bindingNavigatorMoveLastItem.Size = new System.Drawing.Size(29, 24);
             this.bindingNavigatorMoveLastItem.Text = "Переместить в конец";
             // 
             // клиентыBindingNavigatorSaveItem
@@ -307,7 +307,7 @@
             this.клиентыBindingNavigatorSaveItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
             this.клиентыBindingNavigatorSaveItem.Image = ((System.Drawing.Image)(resources.GetObject("клиентыBindingNavigatorSaveItem.Image")));
             this.клиентыBindingNavigatorSaveItem.Name = "клиентыBindingNavigatorSaveItem";
-            this.клиентыBindingNavigatorSaveItem.Size = new System.Drawing.Size(29, 28);
+            this.клиентыBindingNavigatorSaveItem.Size = new System.Drawing.Size(29, 24);
             this.клиентыBindingNavigatorSaveItem.Text = "Сохранить данные";
             this.клиентыBindingNavigatorSaveItem.Click += new System.EventHandler(this.клиентыBindingNavigatorSaveItem_Click);
             // 
@@ -317,7 +317,7 @@
             this.toolStripButtonFind1.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.toolStripButtonFind1.ImageTransparentColor = System.Drawing.Color.Magenta;
             this.toolStripButtonFind1.Name = "toolStripButtonFind1";
-            this.toolStripButtonFind1.Size = new System.Drawing.Size(76, 28);
+            this.toolStripButtonFind1.Size = new System.Drawing.Size(76, 24);
             this.toolStripButtonFind1.Text = "Поиск";
             this.toolStripButtonFind1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.toolStripButtonFind1.Click += new System.EventHandler(this.toolStripButtonFind_Click);
@@ -328,7 +328,7 @@
             this.toolStripButtonOK1.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.toolStripButtonOK1.ImageTransparentColor = System.Drawing.Color.Magenta;
             this.toolStripButtonOK1.Name = "toolStripButtonOK1";
-            this.toolStripButtonOK1.Size = new System.Drawing.Size(93, 28);
+            this.toolStripButtonOK1.Size = new System.Drawing.Size(93, 24);
             this.toolStripButtonOK1.Text = "Выбрать";
             this.toolStripButtonOK1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.toolStripButtonOK1.Click += new System.EventHandler(this.toolStripButtonOK_Click);

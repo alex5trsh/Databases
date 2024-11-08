@@ -1,5 +1,4 @@
-﻿using Databases.realEststeDaleDataSetTableAdapters;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -18,24 +17,24 @@ namespace Databases
             InitializeComponent();
         }
 
-        private void персоналBindingNavigatorSaveItem_Click(object sender, EventArgs e)
+        private void сотрудникиBindingNavigatorSaveItem_Click(object sender, EventArgs e)
         {
             this.Validate();
-            this.персоналBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.realEststeDaleDataSet);
+            this.сотрудникиBindingSource.EndEdit();
+            this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
 
         }
 
-        private void Form1WorkersList_Load(object sender, EventArgs e)
+        private void FormWorkersList_Load(object sender, EventArgs e)
         {
             // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Требования". При необходимости она может быть перемещена или удалена.
-            this.требованияTableAdapter.Fill(this.realEststeDaleDataSet.Требования);
+            //this.требованияTableAdapter.Fill(this.realEstateSaleDataSet.Требования);
             // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Помещения". При необходимости она может быть перемещена или удалена.
-            this.помещенияTableAdapter.Fill(this.realEststeDaleDataSet.Помещения);
+            //this.помещенияTableAdapter.Fill(this.realEstateSaleDataSet.Помещения);
             // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Продажи". При необходимости она может быть перемещена или удалена.
-            this.продажиTableAdapter.Fill(this.realEststeDaleDataSet.Продажи);
+            this.продажиTableAdapter.Fill(this.realEstateSaleDataSet.Продажи);
             // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Персонал". При необходимости она может быть перемещена или удалена.
-            this.персоналTableAdapter.Fill(this.realEststeDaleDataSet.Персонал);
+            this.сотрудникиTableAdapter.Fill(this.realEstateSaleDataSet.Сотрудники);
 
         }
 
@@ -59,11 +58,11 @@ namespace Databases
             Activate();
         }
 
-        private void SalesBindingNavigatorSaveItem_Click(object sender, EventArgs e)
+        private void продажиBindingNavigatorSaveItem_Click(object sender, EventArgs e)
         {
             this.Validate();
             this.продажиBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.realEststeDaleDataSet);
+            this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
         }
 
         string GetSelectedFieldName()
@@ -71,18 +70,18 @@ namespace Databases
             return продажиDataGridView.Columns[продажиDataGridView.CurrentCell.ColumnIndex].DataPropertyName;
         }
 
-        private void продажиDataGridView_CellClick(object sender,DataGridViewCellEventArgs e)
+        private void продажиDataGridView_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-            if (String.Compare(GetSelectedFieldName(), "О помещении", false) ==0)
+            if (String.Compare(GetSelectedFieldName(), "О помещении", false) == 0)
             {
                 int idPremiseCurrent = -1;
                 int.TryParse((((DataRowView)продажиBindingSource.Current)["ID помещения"]).ToString(), out idPremiseCurrent);
-                int idPremise = FormPremisesList1.PremisesForm.ShowSelectForm(idPremiseCurrent);
+                int idPremise = FormPremisesList.PremisesForm.ShowSelectForm(idPremiseCurrent);
                 MessageBox.Show("ID помещения=" + idPremiseCurrent.ToString());
                 ((DataRowView)продажиBindingSource.Current)["ID помещения"] = idPremise;
                 продажиBindingSource.EndEdit();
-                продажиTableAdapter.Update(this.realEststeDaleDataSet);    
-                помещенияTableAdapter.Fill(this.realEststeDaleDataSet.Помещения);
+                продажиTableAdapter.Update(this.realEstateSaleDataSet);
+                //помещенияTableAdapter.Fill(this.realEstateSaleDataSet.Помещения);
             }
 
             if (String.Compare(GetSelectedFieldName(), "О требованиях", false) == 0)
@@ -93,10 +92,11 @@ namespace Databases
                 MessageBox.Show("ID требований=" + idRequirementsCurrent.ToString());
                 ((DataRowView)продажиBindingSource.Current)["ID требований"] = idRequirement;
                 продажиBindingSource.EndEdit();
-                продажиTableAdapter.Update(this.realEststeDaleDataSet);
-                требованияTableAdapter.Fill(this.realEststeDaleDataSet.Требования);
+                продажиTableAdapter.Update(this.realEstateSaleDataSet);
+                //требованияTableAdapter.Fill(this.realEstateSaleDataSet.Требования);
             }
         }
 
     }
 }
+

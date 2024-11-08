@@ -43,14 +43,14 @@ namespace Databases
         {
             this.Validate();
             this.требованияBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.realEststeDaleDataSet);
+            this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
 
         }
 
         private void FormRequirementsList_Load(object sender, EventArgs e)
         {
             // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Требования". При необходимости она может быть перемещена или удалена.
-            this.требованияTableAdapter.Fill(this.realEststeDaleDataSet.Требования);
+            this.требованияTableAdapter.Fill(this.realEstateSaleDataSet.Требования);
 
         }
 
@@ -61,14 +61,13 @@ namespace Databases
             {
                 id = (int)(((DataRowView)требованияBindingSource.Current)["ID покупателя"]);
             }
-            id = FormClientsList1.ClientsForm.ShowSelectForm(id);
+            id = FormClientsList.ClientsForm.ShowSelectForm(id);
             if (id >= 0)
             {
                 MessageBox.Show(id.ToString());
                 ((DataRowView)требованияBindingSource.Current)["ID покупателя"] = id;
                 требованияBindingSource.EndEdit();
             }
-
         }
 
         int idCurrent = -1;
@@ -78,12 +77,12 @@ namespace Databases
             idCurrent = idRequirements;
             ShowDialog();
 
-            return (int)((DataRowView)требованияBindingSource.Current)["ID требований"];
+            return (int)((DataRowView)требованияBindingSource.Current)["ID требования"];
         }
 
         private void FormPremisesList_Shown(object sender, EventArgs e)
         {
-            требованияBindingSource.Position = требованияBindingSource.Find("ID требований", idCurrent);
+            требованияBindingSource.Position = требованияBindingSource.Find("ID требования", idCurrent);
         }
     }
 }

@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormPremisesList));
             System.Windows.Forms.Label владелецLabel;
             System.Windows.Forms.Label iD_владельцаLabel;
             System.Windows.Forms.Label наличие_балконаLabel;
@@ -40,25 +39,24 @@
             System.Windows.Forms.Label районLabel1;
             System.Windows.Forms.Label фотоLabel;
             System.Windows.Forms.Label адресLabel;
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormPremisesList));
             this.realEstateSaleDataSet = new Databases.realEstateSaleDataSet();
             this.помещенияBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.помещенияTableAdapter = new Databases.realEstateSaleDataSetTableAdapters.ПомещенияTableAdapter();
             this.tableAdapterManager = new Databases.realEstateSaleDataSetTableAdapters.TableAdapterManager();
             this.помещенияBindingNavigator = new System.Windows.Forms.BindingNavigator(this.components);
-            this.bindingNavigatorAddNewItem = new System.Windows.Forms.ToolStripButton();
             this.bindingNavigatorCountItem = new System.Windows.Forms.ToolStripLabel();
-            this.bindingNavigatorDeleteItem = new System.Windows.Forms.ToolStripButton();
-            this.bindingNavigatorMoveFirstItem = new System.Windows.Forms.ToolStripButton();
-            this.bindingNavigatorMovePreviousItem = new System.Windows.Forms.ToolStripButton();
             this.bindingNavigatorSeparator = new System.Windows.Forms.ToolStripSeparator();
             this.bindingNavigatorPositionItem = new System.Windows.Forms.ToolStripTextBox();
             this.bindingNavigatorSeparator1 = new System.Windows.Forms.ToolStripSeparator();
-            this.bindingNavigatorMoveNextItem = new System.Windows.Forms.ToolStripButton();
-            this.bindingNavigatorMoveLastItem = new System.Windows.Forms.ToolStripButton();
             this.bindingNavigatorSeparator2 = new System.Windows.Forms.ToolStripSeparator();
-            this.помещенияBindingNavigatorSaveItem = new System.Windows.Forms.ToolStripButton();
             this.openFileDialogPhoto = new System.Windows.Forms.OpenFileDialog();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.районComboBox = new System.Windows.Forms.ComboBox();
+            this.адресTextBox = new System.Windows.Forms.TextBox();
+            this.buttonOpenPhoto = new System.Windows.Forms.Button();
+            this.buttonOwner = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.iD_владельцаTextBox = new System.Windows.Forms.TextBox();
             this.наличие_балконаCheckBox = new System.Windows.Forms.CheckBox();
@@ -67,12 +65,14 @@
             this.площадьTextBox = new System.Windows.Forms.TextBox();
             this.iD_помещенияTextBox = new System.Windows.Forms.TextBox();
             this.этажTextBox = new System.Windows.Forms.TextBox();
-            this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.PhotoPictureBox = new System.Windows.Forms.PictureBox();
-            this.районComboBox = new System.Windows.Forms.ComboBox();
-            this.адресTextBox = new System.Windows.Forms.TextBox();
-            this.buttonOpenPhoto = new System.Windows.Forms.Button();
-            this.buttonOwner = new System.Windows.Forms.Button();
+            this.bindingNavigatorAddNewItem = new System.Windows.Forms.ToolStripButton();
+            this.bindingNavigatorDeleteItem = new System.Windows.Forms.ToolStripButton();
+            this.bindingNavigatorMoveFirstItem = new System.Windows.Forms.ToolStripButton();
+            this.bindingNavigatorMovePreviousItem = new System.Windows.Forms.ToolStripButton();
+            this.bindingNavigatorMoveNextItem = new System.Windows.Forms.ToolStripButton();
+            this.bindingNavigatorMoveLastItem = new System.Windows.Forms.ToolStripButton();
+            this.помещенияBindingNavigatorSaveItem = new System.Windows.Forms.ToolStripButton();
             владелецLabel = new System.Windows.Forms.Label();
             iD_владельцаLabel = new System.Windows.Forms.Label();
             наличие_балконаLabel = new System.Windows.Forms.Label();
@@ -88,10 +88,100 @@
             ((System.ComponentModel.ISupportInitialize)(this.помещенияBindingNavigator)).BeginInit();
             this.помещенияBindingNavigator.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
-            this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
+            this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PhotoPictureBox)).BeginInit();
             this.SuspendLayout();
+            // 
+            // владелецLabel
+            // 
+            владелецLabel.AutoSize = true;
+            владелецLabel.Location = new System.Drawing.Point(6, 88);
+            владелецLabel.Name = "владелецLabel";
+            владелецLabel.Size = new System.Drawing.Size(75, 16);
+            владелецLabel.TabIndex = 23;
+            владелецLabel.Text = "Владелец:";
+            // 
+            // iD_владельцаLabel
+            // 
+            iD_владельцаLabel.AutoSize = true;
+            iD_владельцаLabel.Location = new System.Drawing.Point(6, 62);
+            iD_владельцаLabel.Name = "iD_владельцаLabel";
+            iD_владельцаLabel.Size = new System.Drawing.Size(97, 16);
+            iD_владельцаLabel.TabIndex = 17;
+            iD_владельцаLabel.Text = "ID владельца:";
+            // 
+            // наличие_балконаLabel
+            // 
+            наличие_балконаLabel.AutoSize = true;
+            наличие_балконаLabel.Location = new System.Drawing.Point(6, 201);
+            наличие_балконаLabel.Name = "наличие_балконаLabel";
+            наличие_балконаLabel.Size = new System.Drawing.Size(126, 16);
+            наличие_балконаLabel.TabIndex = 13;
+            наличие_балконаLabel.Text = "Наличие балкона:";
+            // 
+            // количество_комнатLabel
+            // 
+            количество_комнатLabel.AutoSize = true;
+            количество_комнатLabel.Location = new System.Drawing.Point(6, 175);
+            количество_комнатLabel.Name = "количество_комнатLabel";
+            количество_комнатLabel.Size = new System.Drawing.Size(138, 16);
+            количество_комнатLabel.TabIndex = 11;
+            количество_комнатLabel.Text = "Количество комнат:";
+            // 
+            // iD_помещенияLabel
+            // 
+            iD_помещенияLabel.AutoSize = true;
+            iD_помещенияLabel.Location = new System.Drawing.Point(6, 32);
+            iD_помещенияLabel.Name = "iD_помещенияLabel";
+            iD_помещенияLabel.Size = new System.Drawing.Size(99, 16);
+            iD_помещенияLabel.TabIndex = 1;
+            iD_помещенияLabel.Text = "ID помещения:";
+            // 
+            // площадьLabel
+            // 
+            площадьLabel.AutoSize = true;
+            площадьLabel.Location = new System.Drawing.Point(6, 145);
+            площадьLabel.Name = "площадьLabel";
+            площадьLabel.Size = new System.Drawing.Size(68, 16);
+            площадьLabel.TabIndex = 9;
+            площадьLabel.Text = "Площадь:";
+            // 
+            // этажLabel
+            // 
+            этажLabel.AutoSize = true;
+            этажLabel.Location = new System.Drawing.Point(6, 117);
+            этажLabel.Name = "этажLabel";
+            этажLabel.Size = new System.Drawing.Size(44, 16);
+            этажLabel.TabIndex = 7;
+            этажLabel.Text = "Этаж:";
+            // 
+            // районLabel1
+            // 
+            районLabel1.AutoSize = true;
+            районLabel1.Location = new System.Drawing.Point(6, 151);
+            районLabel1.Name = "районLabel1";
+            районLabel1.Size = new System.Drawing.Size(51, 16);
+            районLabel1.TabIndex = 25;
+            районLabel1.Text = "Район:";
+            // 
+            // фотоLabel
+            // 
+            фотоLabel.AutoSize = true;
+            фотоLabel.Location = new System.Drawing.Point(6, 181);
+            фотоLabel.Name = "фотоLabel";
+            фотоLabel.Size = new System.Drawing.Size(44, 16);
+            фотоLabel.TabIndex = 15;
+            фотоLabel.Text = "Фото:";
+            // 
+            // адресLabel
+            // 
+            адресLabel.AutoSize = true;
+            адресLabel.Location = new System.Drawing.Point(6, 120);
+            адресLabel.Name = "адресLabel";
+            адресLabel.Size = new System.Drawing.Size(50, 16);
+            адресLabel.TabIndex = 3;
+            адресLabel.Text = "Адрес:";
             // 
             // realEstateSaleDataSet
             // 
@@ -148,53 +238,17 @@
             this.помещенияBindingNavigator.TabIndex = 0;
             this.помещенияBindingNavigator.Text = "bindingNavigator1";
             // 
-            // bindingNavigatorAddNewItem
-            // 
-            this.bindingNavigatorAddNewItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.bindingNavigatorAddNewItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorAddNewItem.Image")));
-            this.bindingNavigatorAddNewItem.Name = "bindingNavigatorAddNewItem";
-            this.bindingNavigatorAddNewItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorAddNewItem.Size = new System.Drawing.Size(29, 24);
-            this.bindingNavigatorAddNewItem.Text = "Добавить";
-            // 
             // bindingNavigatorCountItem
             // 
             this.bindingNavigatorCountItem.Name = "bindingNavigatorCountItem";
-            this.bindingNavigatorCountItem.Size = new System.Drawing.Size(55, 28);
+            this.bindingNavigatorCountItem.Size = new System.Drawing.Size(55, 24);
             this.bindingNavigatorCountItem.Text = "для {0}";
             this.bindingNavigatorCountItem.ToolTipText = "Общее число элементов";
-            // 
-            // bindingNavigatorDeleteItem
-            // 
-            this.bindingNavigatorDeleteItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.bindingNavigatorDeleteItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorDeleteItem.Image")));
-            this.bindingNavigatorDeleteItem.Name = "bindingNavigatorDeleteItem";
-            this.bindingNavigatorDeleteItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorDeleteItem.Size = new System.Drawing.Size(29, 28);
-            this.bindingNavigatorDeleteItem.Text = "Удалить";
-            // 
-            // bindingNavigatorMoveFirstItem
-            // 
-            this.bindingNavigatorMoveFirstItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.bindingNavigatorMoveFirstItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveFirstItem.Image")));
-            this.bindingNavigatorMoveFirstItem.Name = "bindingNavigatorMoveFirstItem";
-            this.bindingNavigatorMoveFirstItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorMoveFirstItem.Size = new System.Drawing.Size(29, 28);
-            this.bindingNavigatorMoveFirstItem.Text = "Переместить в начало";
-            // 
-            // bindingNavigatorMovePreviousItem
-            // 
-            this.bindingNavigatorMovePreviousItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.bindingNavigatorMovePreviousItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMovePreviousItem.Image")));
-            this.bindingNavigatorMovePreviousItem.Name = "bindingNavigatorMovePreviousItem";
-            this.bindingNavigatorMovePreviousItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorMovePreviousItem.Size = new System.Drawing.Size(29, 28);
-            this.bindingNavigatorMovePreviousItem.Text = "Переместить назад";
             // 
             // bindingNavigatorSeparator
             // 
             this.bindingNavigatorSeparator.Name = "bindingNavigatorSeparator";
-            this.bindingNavigatorSeparator.Size = new System.Drawing.Size(6, 31);
+            this.bindingNavigatorSeparator.Size = new System.Drawing.Size(6, 27);
             // 
             // bindingNavigatorPositionItem
             // 
@@ -209,39 +263,12 @@
             // bindingNavigatorSeparator1
             // 
             this.bindingNavigatorSeparator1.Name = "bindingNavigatorSeparator1";
-            this.bindingNavigatorSeparator1.Size = new System.Drawing.Size(6, 31);
-            // 
-            // bindingNavigatorMoveNextItem
-            // 
-            this.bindingNavigatorMoveNextItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.bindingNavigatorMoveNextItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveNextItem.Image")));
-            this.bindingNavigatorMoveNextItem.Name = "bindingNavigatorMoveNextItem";
-            this.bindingNavigatorMoveNextItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorMoveNextItem.Size = new System.Drawing.Size(29, 28);
-            this.bindingNavigatorMoveNextItem.Text = "Переместить вперед";
-            // 
-            // bindingNavigatorMoveLastItem
-            // 
-            this.bindingNavigatorMoveLastItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.bindingNavigatorMoveLastItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveLastItem.Image")));
-            this.bindingNavigatorMoveLastItem.Name = "bindingNavigatorMoveLastItem";
-            this.bindingNavigatorMoveLastItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorMoveLastItem.Size = new System.Drawing.Size(29, 28);
-            this.bindingNavigatorMoveLastItem.Text = "Переместить в конец";
+            this.bindingNavigatorSeparator1.Size = new System.Drawing.Size(6, 27);
             // 
             // bindingNavigatorSeparator2
             // 
             this.bindingNavigatorSeparator2.Name = "bindingNavigatorSeparator2";
-            this.bindingNavigatorSeparator2.Size = new System.Drawing.Size(6, 31);
-            // 
-            // помещенияBindingNavigatorSaveItem
-            // 
-            this.помещенияBindingNavigatorSaveItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.помещенияBindingNavigatorSaveItem.Image = ((System.Drawing.Image)(resources.GetObject("помещенияBindingNavigatorSaveItem.Image")));
-            this.помещенияBindingNavigatorSaveItem.Name = "помещенияBindingNavigatorSaveItem";
-            this.помещенияBindingNavigatorSaveItem.Size = new System.Drawing.Size(29, 28);
-            this.помещенияBindingNavigatorSaveItem.Text = "Сохранить данные";
-            this.помещенияBindingNavigatorSaveItem.Click += new System.EventHandler(this.помещенияBindingNavigatorSaveItem_Click);
+            this.bindingNavigatorSeparator2.Size = new System.Drawing.Size(6, 27);
             // 
             // openFileDialogPhoto
             // 
@@ -259,164 +286,9 @@
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 1;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 629F));
             this.tableLayoutPanel1.Size = new System.Drawing.Size(1014, 629);
             this.tableLayoutPanel1.TabIndex = 29;
-            // 
-            // groupBox1
-            // 
-            this.groupBox1.Controls.Add(владелецLabel);
-            this.groupBox1.Controls.Add(this.iD_владельцаTextBox);
-            this.groupBox1.Controls.Add(iD_владельцаLabel);
-            this.groupBox1.Controls.Add(this.наличие_балконаCheckBox);
-            this.groupBox1.Controls.Add(наличие_балконаLabel);
-            this.groupBox1.Controls.Add(this.владелецLabel1);
-            this.groupBox1.Controls.Add(this.количество_комнатTextBox);
-            this.groupBox1.Controls.Add(количество_комнатLabel);
-            this.groupBox1.Controls.Add(iD_помещенияLabel);
-            this.groupBox1.Controls.Add(this.площадьTextBox);
-            this.groupBox1.Controls.Add(this.iD_помещенияTextBox);
-            this.groupBox1.Controls.Add(площадьLabel);
-            this.groupBox1.Controls.Add(this.этажTextBox);
-            this.groupBox1.Controls.Add(этажLabel);
-            this.groupBox1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.groupBox1.Location = new System.Drawing.Point(3, 3);
-            this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(501, 623);
-            this.groupBox1.TabIndex = 28;
-            this.groupBox1.TabStop = false;
-            // 
-            // владелецLabel
-            // 
-            владелецLabel.AutoSize = true;
-            владелецLabel.Location = new System.Drawing.Point(6, 88);
-            владелецLabel.Name = "владелецLabel";
-            владелецLabel.Size = new System.Drawing.Size(75, 16);
-            владелецLabel.TabIndex = 23;
-            владелецLabel.Text = "Владелец:";
-            // 
-            // iD_владельцаTextBox
-            // 
-            this.iD_владельцаTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.iD_владельцаTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "ID владельца", true));
-            this.iD_владельцаTextBox.Location = new System.Drawing.Point(150, 57);
-            this.iD_владельцаTextBox.Name = "iD_владельцаTextBox";
-            this.iD_владельцаTextBox.Size = new System.Drawing.Size(189, 22);
-            this.iD_владельцаTextBox.TabIndex = 18;
-            // 
-            // iD_владельцаLabel
-            // 
-            iD_владельцаLabel.AutoSize = true;
-            iD_владельцаLabel.Location = new System.Drawing.Point(6, 62);
-            iD_владельцаLabel.Name = "iD_владельцаLabel";
-            iD_владельцаLabel.Size = new System.Drawing.Size(97, 16);
-            iD_владельцаLabel.TabIndex = 17;
-            iD_владельцаLabel.Text = "ID владельца:";
-            // 
-            // наличие_балконаCheckBox
-            // 
-            this.наличие_балконаCheckBox.DataBindings.Add(new System.Windows.Forms.Binding("CheckState", this.помещенияBindingSource, "Наличие балкона", true));
-            this.наличие_балконаCheckBox.Location = new System.Drawing.Point(150, 201);
-            this.наличие_балконаCheckBox.Name = "наличие_балконаCheckBox";
-            this.наличие_балконаCheckBox.Size = new System.Drawing.Size(104, 24);
-            this.наличие_балконаCheckBox.TabIndex = 14;
-            this.наличие_балконаCheckBox.UseVisualStyleBackColor = true;
-            // 
-            // наличие_балконаLabel
-            // 
-            наличие_балконаLabel.AutoSize = true;
-            наличие_балконаLabel.Location = new System.Drawing.Point(6, 201);
-            наличие_балконаLabel.Name = "наличие_балконаLabel";
-            наличие_балконаLabel.Size = new System.Drawing.Size(126, 16);
-            наличие_балконаLabel.TabIndex = 13;
-            наличие_балконаLabel.Text = "Наличие балкона:";
-            // 
-            // владелецLabel1
-            // 
-            this.владелецLabel1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.владелецLabel1.Location = new System.Drawing.Point(147, 88);
-            this.владелецLabel1.Name = "владелецLabel1";
-            this.владелецLabel1.Size = new System.Drawing.Size(333, 23);
-            this.владелецLabel1.TabIndex = 24;
-            this.владелецLabel1.Text = "label1";
-            // 
-            // количество_комнатTextBox
-            // 
-            this.количество_комнатTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.количество_комнатTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "Количество комнат", true));
-            this.количество_комнатTextBox.Location = new System.Drawing.Point(150, 170);
-            this.количество_комнатTextBox.Name = "количество_комнатTextBox";
-            this.количество_комнатTextBox.Size = new System.Drawing.Size(183, 22);
-            this.количество_комнатTextBox.TabIndex = 12;
-            // 
-            // количество_комнатLabel
-            // 
-            количество_комнатLabel.AutoSize = true;
-            количество_комнатLabel.Location = new System.Drawing.Point(6, 175);
-            количество_комнатLabel.Name = "количество_комнатLabel";
-            количество_комнатLabel.Size = new System.Drawing.Size(138, 16);
-            количество_комнатLabel.TabIndex = 11;
-            количество_комнатLabel.Text = "Количество комнат:";
-            // 
-            // iD_помещенияLabel
-            // 
-            iD_помещенияLabel.AutoSize = true;
-            iD_помещенияLabel.Location = new System.Drawing.Point(6, 32);
-            iD_помещенияLabel.Name = "iD_помещенияLabel";
-            iD_помещенияLabel.Size = new System.Drawing.Size(99, 16);
-            iD_помещенияLabel.TabIndex = 1;
-            iD_помещенияLabel.Text = "ID помещения:";
-            // 
-            // площадьTextBox
-            // 
-            this.площадьTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.площадьTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "Площадь", true));
-            this.площадьTextBox.Location = new System.Drawing.Point(150, 142);
-            this.площадьTextBox.Name = "площадьTextBox";
-            this.площадьTextBox.Size = new System.Drawing.Size(183, 22);
-            this.площадьTextBox.TabIndex = 10;
-            // 
-            // iD_помещенияTextBox
-            // 
-            this.iD_помещенияTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.iD_помещенияTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "ID помещения", true));
-            this.iD_помещенияTextBox.Location = new System.Drawing.Point(150, 29);
-            this.iD_помещенияTextBox.Name = "iD_помещенияTextBox";
-            this.iD_помещенияTextBox.Size = new System.Drawing.Size(189, 22);
-            this.iD_помещенияTextBox.TabIndex = 2;
-            // 
-            // площадьLabel
-            // 
-            площадьLabel.AutoSize = true;
-            площадьLabel.Location = new System.Drawing.Point(6, 145);
-            площадьLabel.Name = "площадьLabel";
-            площадьLabel.Size = new System.Drawing.Size(68, 16);
-            площадьLabel.TabIndex = 9;
-            площадьLabel.Text = "Площадь:";
-            // 
-            // этажTextBox
-            // 
-            this.этажTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.этажTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "Этаж", true));
-            this.этажTextBox.Location = new System.Drawing.Point(150, 114);
-            this.этажTextBox.Name = "этажTextBox";
-            this.этажTextBox.Size = new System.Drawing.Size(183, 22);
-            this.этажTextBox.TabIndex = 8;
-            // 
-            // этажLabel
-            // 
-            этажLabel.AutoSize = true;
-            этажLabel.Location = new System.Drawing.Point(6, 117);
-            этажLabel.Name = "этажLabel";
-            этажLabel.Size = new System.Drawing.Size(44, 16);
-            этажLabel.TabIndex = 7;
-            этажLabel.Text = "Этаж:";
             // 
             // groupBox2
             // 
@@ -434,34 +306,6 @@
             this.groupBox2.Size = new System.Drawing.Size(501, 623);
             this.groupBox2.TabIndex = 29;
             this.groupBox2.TabStop = false;
-            // 
-            // районLabel1
-            // 
-            районLabel1.AutoSize = true;
-            районLabel1.Location = new System.Drawing.Point(6, 151);
-            районLabel1.Name = "районLabel1";
-            районLabel1.Size = new System.Drawing.Size(51, 16);
-            районLabel1.TabIndex = 25;
-            районLabel1.Text = "Район:";
-            // 
-            // PhotoPictureBox
-            // 
-            this.PhotoPictureBox.DataBindings.Add(new System.Windows.Forms.Binding("Image", this.помещенияBindingSource, "Фото", true));
-            this.PhotoPictureBox.Location = new System.Drawing.Point(9, 207);
-            this.PhotoPictureBox.Name = "PhotoPictureBox";
-            this.PhotoPictureBox.Size = new System.Drawing.Size(286, 181);
-            this.PhotoPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.PhotoPictureBox.TabIndex = 16;
-            this.PhotoPictureBox.TabStop = false;
-            // 
-            // фотоLabel
-            // 
-            фотоLabel.AutoSize = true;
-            фотоLabel.Location = new System.Drawing.Point(6, 181);
-            фотоLabel.Name = "фотоLabel";
-            фотоLabel.Size = new System.Drawing.Size(44, 16);
-            фотоLabel.TabIndex = 15;
-            фотоLabel.Text = "Фото:";
             // 
             // районComboBox
             // 
@@ -497,15 +341,7 @@
             this.buttonOpenPhoto.TabIndex = 25;
             this.buttonOpenPhoto.Text = "Открыть фото";
             this.buttonOpenPhoto.UseVisualStyleBackColor = true;
-            // 
-            // адресLabel
-            // 
-            адресLabel.AutoSize = true;
-            адресLabel.Location = new System.Drawing.Point(6, 120);
-            адресLabel.Name = "адресLabel";
-            адресLabel.Size = new System.Drawing.Size(50, 16);
-            адресLabel.TabIndex = 3;
-            адресLabel.Text = "Адрес:";
+            this.buttonOpenPhoto.Click += new System.EventHandler(this.buttonOpenPhoto_Click);
             // 
             // buttonOwner
             // 
@@ -516,6 +352,172 @@
             this.buttonOwner.TabIndex = 22;
             this.buttonOwner.Text = "Владелец";
             this.buttonOwner.UseVisualStyleBackColor = true;
+            this.buttonOwner.Click += new System.EventHandler(this.buttonOwner_Click);
+            // 
+            // groupBox1
+            // 
+            this.groupBox1.Controls.Add(владелецLabel);
+            this.groupBox1.Controls.Add(this.iD_владельцаTextBox);
+            this.groupBox1.Controls.Add(iD_владельцаLabel);
+            this.groupBox1.Controls.Add(this.наличие_балконаCheckBox);
+            this.groupBox1.Controls.Add(наличие_балконаLabel);
+            this.groupBox1.Controls.Add(this.владелецLabel1);
+            this.groupBox1.Controls.Add(this.количество_комнатTextBox);
+            this.groupBox1.Controls.Add(количество_комнатLabel);
+            this.groupBox1.Controls.Add(iD_помещенияLabel);
+            this.groupBox1.Controls.Add(this.площадьTextBox);
+            this.groupBox1.Controls.Add(this.iD_помещенияTextBox);
+            this.groupBox1.Controls.Add(площадьLabel);
+            this.groupBox1.Controls.Add(this.этажTextBox);
+            this.groupBox1.Controls.Add(этажLabel);
+            this.groupBox1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.groupBox1.Location = new System.Drawing.Point(3, 3);
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.Size = new System.Drawing.Size(501, 623);
+            this.groupBox1.TabIndex = 28;
+            this.groupBox1.TabStop = false;
+            // 
+            // iD_владельцаTextBox
+            // 
+            this.iD_владельцаTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.iD_владельцаTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "ID владельца", true));
+            this.iD_владельцаTextBox.Location = new System.Drawing.Point(150, 57);
+            this.iD_владельцаTextBox.Name = "iD_владельцаTextBox";
+            this.iD_владельцаTextBox.Size = new System.Drawing.Size(189, 22);
+            this.iD_владельцаTextBox.TabIndex = 18;
+            // 
+            // наличие_балконаCheckBox
+            // 
+            this.наличие_балконаCheckBox.DataBindings.Add(new System.Windows.Forms.Binding("CheckState", this.помещенияBindingSource, "Наличие балкона", true));
+            this.наличие_балконаCheckBox.Location = new System.Drawing.Point(150, 201);
+            this.наличие_балконаCheckBox.Name = "наличие_балконаCheckBox";
+            this.наличие_балконаCheckBox.Size = new System.Drawing.Size(104, 24);
+            this.наличие_балконаCheckBox.TabIndex = 14;
+            this.наличие_балконаCheckBox.UseVisualStyleBackColor = true;
+            // 
+            // владелецLabel1
+            // 
+            this.владелецLabel1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.владелецLabel1.Location = new System.Drawing.Point(147, 88);
+            this.владелецLabel1.Name = "владелецLabel1";
+            this.владелецLabel1.Size = new System.Drawing.Size(333, 23);
+            this.владелецLabel1.TabIndex = 24;
+            this.владелецLabel1.Text = "label1";
+            // 
+            // количество_комнатTextBox
+            // 
+            this.количество_комнатTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.количество_комнатTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "Количество комнат", true));
+            this.количество_комнатTextBox.Location = new System.Drawing.Point(150, 170);
+            this.количество_комнатTextBox.Name = "количество_комнатTextBox";
+            this.количество_комнатTextBox.Size = new System.Drawing.Size(183, 22);
+            this.количество_комнатTextBox.TabIndex = 12;
+            // 
+            // площадьTextBox
+            // 
+            this.площадьTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.площадьTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "Площадь", true));
+            this.площадьTextBox.Location = new System.Drawing.Point(150, 142);
+            this.площадьTextBox.Name = "площадьTextBox";
+            this.площадьTextBox.Size = new System.Drawing.Size(183, 22);
+            this.площадьTextBox.TabIndex = 10;
+            // 
+            // iD_помещенияTextBox
+            // 
+            this.iD_помещенияTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.iD_помещенияTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "ID помещения", true));
+            this.iD_помещенияTextBox.Location = new System.Drawing.Point(150, 29);
+            this.iD_помещенияTextBox.Name = "iD_помещенияTextBox";
+            this.iD_помещенияTextBox.Size = new System.Drawing.Size(189, 22);
+            this.iD_помещенияTextBox.TabIndex = 2;
+            // 
+            // этажTextBox
+            // 
+            this.этажTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.этажTextBox.DataBindings.Add(new System.Windows.Forms.Binding("Text", this.помещенияBindingSource, "Этаж", true));
+            this.этажTextBox.Location = new System.Drawing.Point(150, 114);
+            this.этажTextBox.Name = "этажTextBox";
+            this.этажTextBox.Size = new System.Drawing.Size(183, 22);
+            this.этажTextBox.TabIndex = 8;
+            // 
+            // PhotoPictureBox
+            // 
+            this.PhotoPictureBox.DataBindings.Add(new System.Windows.Forms.Binding("Image", this.помещенияBindingSource, "Фото", true));
+            this.PhotoPictureBox.Location = new System.Drawing.Point(9, 207);
+            this.PhotoPictureBox.Name = "PhotoPictureBox";
+            this.PhotoPictureBox.Size = new System.Drawing.Size(286, 181);
+            this.PhotoPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.PhotoPictureBox.TabIndex = 16;
+            this.PhotoPictureBox.TabStop = false;
+            // 
+            // bindingNavigatorAddNewItem
+            // 
+            this.bindingNavigatorAddNewItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.bindingNavigatorAddNewItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorAddNewItem.Image")));
+            this.bindingNavigatorAddNewItem.Name = "bindingNavigatorAddNewItem";
+            this.bindingNavigatorAddNewItem.RightToLeftAutoMirrorImage = true;
+            this.bindingNavigatorAddNewItem.Size = new System.Drawing.Size(29, 24);
+            this.bindingNavigatorAddNewItem.Text = "Добавить";
+            // 
+            // bindingNavigatorDeleteItem
+            // 
+            this.bindingNavigatorDeleteItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.bindingNavigatorDeleteItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorDeleteItem.Image")));
+            this.bindingNavigatorDeleteItem.Name = "bindingNavigatorDeleteItem";
+            this.bindingNavigatorDeleteItem.RightToLeftAutoMirrorImage = true;
+            this.bindingNavigatorDeleteItem.Size = new System.Drawing.Size(29, 24);
+            this.bindingNavigatorDeleteItem.Text = "Удалить";
+            // 
+            // bindingNavigatorMoveFirstItem
+            // 
+            this.bindingNavigatorMoveFirstItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.bindingNavigatorMoveFirstItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveFirstItem.Image")));
+            this.bindingNavigatorMoveFirstItem.Name = "bindingNavigatorMoveFirstItem";
+            this.bindingNavigatorMoveFirstItem.RightToLeftAutoMirrorImage = true;
+            this.bindingNavigatorMoveFirstItem.Size = new System.Drawing.Size(29, 24);
+            this.bindingNavigatorMoveFirstItem.Text = "Переместить в начало";
+            // 
+            // bindingNavigatorMovePreviousItem
+            // 
+            this.bindingNavigatorMovePreviousItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.bindingNavigatorMovePreviousItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMovePreviousItem.Image")));
+            this.bindingNavigatorMovePreviousItem.Name = "bindingNavigatorMovePreviousItem";
+            this.bindingNavigatorMovePreviousItem.RightToLeftAutoMirrorImage = true;
+            this.bindingNavigatorMovePreviousItem.Size = new System.Drawing.Size(29, 24);
+            this.bindingNavigatorMovePreviousItem.Text = "Переместить назад";
+            // 
+            // bindingNavigatorMoveNextItem
+            // 
+            this.bindingNavigatorMoveNextItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.bindingNavigatorMoveNextItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveNextItem.Image")));
+            this.bindingNavigatorMoveNextItem.Name = "bindingNavigatorMoveNextItem";
+            this.bindingNavigatorMoveNextItem.RightToLeftAutoMirrorImage = true;
+            this.bindingNavigatorMoveNextItem.Size = new System.Drawing.Size(29, 24);
+            this.bindingNavigatorMoveNextItem.Text = "Переместить вперед";
+            // 
+            // bindingNavigatorMoveLastItem
+            // 
+            this.bindingNavigatorMoveLastItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.bindingNavigatorMoveLastItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorMoveLastItem.Image")));
+            this.bindingNavigatorMoveLastItem.Name = "bindingNavigatorMoveLastItem";
+            this.bindingNavigatorMoveLastItem.RightToLeftAutoMirrorImage = true;
+            this.bindingNavigatorMoveLastItem.Size = new System.Drawing.Size(29, 24);
+            this.bindingNavigatorMoveLastItem.Text = "Переместить в конец";
+            // 
+            // помещенияBindingNavigatorSaveItem
+            // 
+            this.помещенияBindingNavigatorSaveItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.помещенияBindingNavigatorSaveItem.Image = ((System.Drawing.Image)(resources.GetObject("помещенияBindingNavigatorSaveItem.Image")));
+            this.помещенияBindingNavigatorSaveItem.Name = "помещенияBindingNavigatorSaveItem";
+            this.помещенияBindingNavigatorSaveItem.Size = new System.Drawing.Size(29, 24);
+            this.помещенияBindingNavigatorSaveItem.Text = "Сохранить данные";
+            this.помещенияBindingNavigatorSaveItem.Click += new System.EventHandler(this.помещенияBindingNavigatorSaveItem_Click);
             // 
             // FormPremisesList
             // 
@@ -527,16 +529,17 @@
             this.Name = "FormPremisesList";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.FormPremisesList_Load);
+            this.Shown += new System.EventHandler(this.FormPremisesList_Shown);
             ((System.ComponentModel.ISupportInitialize)(this.realEstateSaleDataSet)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.помещенияBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.помещенияBindingNavigator)).EndInit();
             this.помещенияBindingNavigator.ResumeLayout(false);
             this.помещенияBindingNavigator.PerformLayout();
             this.tableLayoutPanel1.ResumeLayout(false);
-            this.groupBox1.ResumeLayout(false);
-            this.groupBox1.PerformLayout();
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
+            this.groupBox1.ResumeLayout(false);
+            this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PhotoPictureBox)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

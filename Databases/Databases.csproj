@@ -46,6 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormClientsList.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -70,6 +76,12 @@
     <Compile Include="FormRequirementsList.Designer.cs">
       <DependentUpon>FormRequirementsList.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormRequirementsList1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRequirementsList1.Designer.cs">
+      <DependentUpon>FormRequirementsList1.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormSQL.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -81,6 +93,12 @@
     </Compile>
     <Compile Include="FormWorkersList.Designer.cs">
       <DependentUpon>FormWorkersList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormWorkersList1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormWorkersList1.Designer.cs">
+      <DependentUpon>FormWorkersList1.cs</DependentUpon>
     </Compile>
     <Compile Include="FormMain.cs">
       <SubType>Form</SubType>
@@ -109,6 +127,9 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>realEststeDaleDataSet.xsd</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FormClientsList.resx">
       <DependentUpon>FormClientsList.cs</DependentUpon>
     </EmbeddedResource>
@@ -121,11 +142,17 @@
     <EmbeddedResource Include="FormRequirementsList.resx">
       <DependentUpon>FormRequirementsList.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FormRequirementsList1.resx">
+      <DependentUpon>FormRequirementsList1.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FormSQL.resx">
       <DependentUpon>FormSQL.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormWorkersList.resx">
       <DependentUpon>FormWorkersList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormWorkersList1.resx">
+      <DependentUpon>FormWorkersList1.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormMain.resx">
       <DependentUpon>FormMain.cs</DependentUpon>
