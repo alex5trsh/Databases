@@ -77,7 +77,7 @@ namespace Databases
             {
                 int idPremiseCurrent = -1;
                 int.TryParse((((DataRowView)продажиBindingSource.Current)["ID помещения"]).ToString(), out idPremiseCurrent);
-                int idPremise = FormPremisesList.PremisesForm.ShowSelectForm(idPremiseCurrent);
+                int idPremise = FormPremisesList1.PremisesForm.ShowSelectForm(idPremiseCurrent);
                 MessageBox.Show("ID помещения=" + idPremiseCurrent.ToString());
                 ((DataRowView)продажиBindingSource.Current)["ID помещения"] = idPremise;
                 продажиBindingSource.EndEdit();

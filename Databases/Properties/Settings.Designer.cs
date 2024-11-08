@@ -45,5 +45,16 @@ namespace Databases.Properties {
                 return ((string)(this["realEststeDaleConnectionString"]));
             }
         }
+        
+        [global::System.Configuration.ApplicationScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=SASHA;Initial Catalog=realEstateSale;Integrated Security=True;Encrypt" +
+            "=True;TrustServerCertificate=True")]
+        public string realEstateSaleConnectionString {
+            get {
+                return ((string)(this["realEstateSaleConnectionString"]));
+            }
+        }
     }
 }

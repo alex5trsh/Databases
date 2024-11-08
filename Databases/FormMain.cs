@@ -25,9 +25,9 @@ namespace Databases
 
         private void FormMain_FormClosing(object sender, FormClosingEventArgs e)
         {
-            //e.Cancel = MessageBox.Show("Вы хотите закрыть программу?",
-            //"Внимание", MessageBoxButtons.YesNo, MessageBoxIcon.Question) !=
-            //DialogResult.Yes;
+            e.Cancel = MessageBox.Show("Вы хотите закрыть программу?",
+            "Внимание", MessageBoxButtons.YesNo, MessageBoxIcon.Question) !=
+            DialogResult.Yes;
         }
 
         private void FormMain_FormClosed(object sender, FormClosedEventArgs e)
@@ -45,6 +45,7 @@ namespace Databases
         private void PremisesToolStripMenuItem_Click(object sender, EventArgs e)
         {
             FormPremisesList.PremisesForm.ShowForm();
+
         }
 
         private void WorkersToolStripButton_Click(object sender, EventArgs e)
@@ -64,7 +65,7 @@ namespace Databases
 
         private void запросыToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            FormSQL.SQLForm.ShowForm();
+            //FormSQL.SQLForm.ShowForm();
         }
     }
 }

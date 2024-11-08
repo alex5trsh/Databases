@@ -61,7 +61,7 @@ namespace Databases
             {
                 id = (int)(((DataRowView)требованияBindingSource.Current)["ID покупателя"]);
             }
-            id = FormClientsList.ClientsForm.ShowSelectForm(id);
+            id = FormClientsList1.ClientsForm.ShowSelectForm(id);
             if (id >= 0)
             {
                 MessageBox.Show(id.ToString());

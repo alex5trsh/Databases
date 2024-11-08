@@ -20,19 +20,17 @@ namespace Databases
         private void помещенияBindingNavigatorSaveItem_Click(object sender, EventArgs e)
         {
             this.Validate();
-            this.premisesBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.realEststeDaleDataSet);
+            this.помещенияBindingSource.EndEdit();
+            this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
 
         }
 
         private void FormPremisesList_Load(object sender, EventArgs e)
         {
+            // TODO: данная строка кода позволяет загрузить данные в таблицу "realEstateSaleDataSet.Помещения". При необходимости она может быть перемещена или удалена.
+            this.помещенияTableAdapter.Fill(this.realEstateSaleDataSet.Помещения);
             // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Клиенты". При необходимости она может быть перемещена или удалена.
-            this.клиентыTableAdapter.Fill(this.realEststeDaleDataSet.Клиенты);
-            // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Помещения". При необходимости она может быть перемещена или удалена.
-            this.помещенияTableAdapter.Fill(this.realEststeDaleDataSet.Помещения);
-            // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Помещения". При необходимости она может быть перемещена или удалена.
-            this.помещенияTableAdapter.Fill(this.realEststeDaleDataSet.Помещения);
+            //this.клиентыTableAdapter.Fill(this.realEstateSaleDataSet.Клиенты);
 
         }
 
@@ -53,7 +51,7 @@ namespace Databases
 
         public void ShowForm()
         {
-            premisesBindingSource.Position = 0;
+            помещенияBindingSource.Position = 0;
             Show();
             Activate();
         }
@@ -63,8 +61,8 @@ namespace Databases
             try
             {
                 this.Validate();
-                this.premisesBindingSource.EndEdit();
-                this.tableAdapterManager.UpdateAll(this.realEststeDaleDataSet);
+                this.помещенияBindingSource.EndEdit();
+                this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
             }
             catch (Exception err)
             {
@@ -77,13 +75,11 @@ namespace Databases
         string fileImage = "";
         private void buttonOpenPhoto_Click(object sender, EventArgs e)
         {
-
             openFileDialogPhoto.Title = "Укажите файл для фото";
             if (openFileDialogPhoto.ShowDialog() == DialogResult.OK)
             {
                 fileImage = openFileDialogPhoto.FileName;
-                PhotoPictureBox.Image = new
-                Bitmap(openFileDialogPhoto.FileName);
+                PhotoPictureBox.Image = new Bitmap(openFileDialogPhoto.FileName);
             }
             else fileImage = "";
         }
@@ -91,17 +87,17 @@ namespace Databases
         private void buttonOwner_Click(object sender, EventArgs e)
         {
             int id = -1;
-            if (((DataRowView)premisesBindingSource.Current)["ID владельца"].ToString() != "")
+            if (((DataRowView)помещенияBindingSource.Current)["ID владельца"].ToString() != "")
             {
-                id = (int)(((DataRowView)premisesBindingSource.Current)["ID владельца"]);
+                id = (int)(((DataRowView)помещенияBindingSource.Current)["ID владельца"]);
             }
-            id = FormClientsList.ClientsForm.ShowSelectForm(id);
+            id = FormClientsList1.ClientsForm.ShowSelectForm(id);
             if (id >= 0)
             {
                 MessageBox.Show(id.ToString());
-                ((DataRowView)premisesBindingSource.Current)["ID владельца"] = id;
-                premisesBindingSource.EndEdit();
-                клиентыTableAdapter.Fill(this.realEststeDaleDataSet.Клиенты);
+                ((DataRowView)помещенияBindingSource.Current)["ID владельца"] = id;
+                помещенияBindingSource.EndEdit();
+                //клиентыTableAdapter.Fill(this.realEstateSaleDataSet.Клиенты);
             }
         }
 
@@ -112,12 +108,12 @@ namespace Databases
             idCurrent = idPremise;
             ShowDialog();
 
-            return (int)((DataRowView)premisesBindingSource.Current)["ID помещения"];
+            return (int)((DataRowView)помещенияBindingSource.Current)["ID помещения"];
         }
 
         private void FormPremisesList_Shown(object sender, EventArgs e)
         {
-            premisesBindingSource.Position =premisesBindingSource.Find("ID помещения", idCurrent);
+            помещенияBindingSource.Position = помещенияBindingSource.Find("ID помещения", idCurrent);
         }
     }
 }

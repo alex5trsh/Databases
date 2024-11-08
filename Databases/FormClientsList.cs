@@ -45,7 +45,7 @@ namespace Databases
 
             this.Validate();
             this.клиентыBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.realEststeDaleDataSet);
+            this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
 
         }
 
@@ -86,37 +86,13 @@ namespace Databases
         private void FormClientsList_Load(object sender, EventArgs e)
         {
             // TODO: данная строка кода позволяет загрузить данные в таблицу "realEststeDaleDataSet.Клиенты". При необходимости она может быть перемещена или удалена.
-            this.клиентыTableAdapter.Fill(this.realEststeDaleDataSet.Клиенты);
+            this.клиентыTableAdapter.Fill(this.realEstateSaleDataSet.Клиенты);
 
         }
 
         private void checkBoxFind_CheckedChanged(object sender, EventArgs e)
         {
-            if (checkBoxFind.Checked)
-            {
-                if (toolStripTextBoxFind.Text == "")
-                    MessageBox.Show("Вы ничего не задали", "Внимание",
-                    MessageBoxButtons.OK, MessageBoxIcon.Information);
-                else
-                    try
-                    {
-                        клиентыBindingSource.Filter = GetSelectedFieldName() + "='" + toolStripTextBoxFind.Text + "'";
-                    }
-                    catch (Exception err)
-                    {
-                        MessageBox.Show("Ошибка фильтрации \n" + err.Message);
-                    }
-            }
-            else
-            {
-                клиентыBindingSource.Filter = "";
-            }
-            if (клиентыBindingSource.Count == 0)
-            {
-                MessageBox.Show("Нет таких");
-                клиентыBindingSource.Filter = "";
-                checkBoxFind.Checked = false;
-            }
+
         }
 
         private void toolStripButtonOK_Click(object sender, EventArgs e)
@@ -142,6 +118,21 @@ namespace Databases
         private void FormClientsList_Shown(object sender, EventArgs e)
         {
             клиентыBindingSource.Position = клиентыBindingSource.Find("ID клиента", idCurrent);
+        }
+
+        private void клиентыBindingNavigatorSaveItem_Click_1(object sender, EventArgs e)
+        {
+            this.Validate();
+            this.клиентыBindingSource.EndEdit();
+            this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
+
+        }
+
+        private void FormClientsList_Load_1(object sender, EventArgs e)
+        {
+            // TODO: данная строка кода позволяет загрузить данные в таблицу "realEstateSaleDataSet.Клиенты". При необходимости она может быть перемещена или удалена.
+            this.клиентыTableAdapter.Fill(this.realEstateSaleDataSet.Клиенты);
+
         }
     }
 }
