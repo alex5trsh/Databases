@@ -34,7 +34,7 @@
             System.Windows.Forms.Label должностьLabel;
             System.Windows.Forms.Label номер_телефонаLabel;
             System.Windows.Forms.Label полLabel;
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormWorkersList1));
             this.персоналBindingNavigator = new System.Windows.Forms.BindingNavigator(this.components);
             this.персоналBindingSource = new System.Windows.Forms.BindingSource(this.components);
@@ -190,7 +190,7 @@
             this.персоналBindingNavigator.MovePreviousItem = this.bindingNavigatorMovePreviousItem;
             this.персоналBindingNavigator.Name = "персоналBindingNavigator";
             this.персоналBindingNavigator.PositionItem = this.bindingNavigatorPositionItem;
-            this.персоналBindingNavigator.Size = new System.Drawing.Size(1084, 27);
+            this.персоналBindingNavigator.Size = new System.Drawing.Size(1084, 31);
             this.персоналBindingNavigator.TabIndex = 0;
             this.персоналBindingNavigator.Text = "bindingNavigator1";
             // 
@@ -339,7 +339,7 @@
             this.SalesBindingNavigator.MovePreviousItem = this.toolStripButton4;
             this.SalesBindingNavigator.Name = "SalesBindingNavigator";
             this.SalesBindingNavigator.PositionItem = this.toolStripTextBox1;
-            this.SalesBindingNavigator.Size = new System.Drawing.Size(1078, 27);
+            this.SalesBindingNavigator.Size = new System.Drawing.Size(1078, 31);
             this.SalesBindingNavigator.TabIndex = 12;
             this.SalesBindingNavigator.Text = "bindingNavigator1";
             // 
@@ -411,9 +411,9 @@
             // dataGridViewTextBoxColumn5
             // 
             this.dataGridViewTextBoxColumn5.DataPropertyName = "Цена";
-            dataGridViewCellStyle1.Format = "C2";
-            dataGridViewCellStyle1.NullValue = null;
-            this.dataGridViewTextBoxColumn5.DefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle2.Format = "C2";
+            dataGridViewCellStyle2.NullValue = null;
+            this.dataGridViewTextBoxColumn5.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridViewTextBoxColumn5.HeaderText = "Цена";
             this.dataGridViewTextBoxColumn5.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn5.Name = "dataGridViewTextBoxColumn5";
@@ -670,7 +670,7 @@
             this.bindingNavigatorAddNewItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorAddNewItem.Image")));
             this.bindingNavigatorAddNewItem.Name = "bindingNavigatorAddNewItem";
             this.bindingNavigatorAddNewItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorAddNewItem.Size = new System.Drawing.Size(29, 24);
+            this.bindingNavigatorAddNewItem.Size = new System.Drawing.Size(29, 28);
             this.bindingNavigatorAddNewItem.Text = "Добавить";
             // 
             // bindingNavigatorDeleteItem

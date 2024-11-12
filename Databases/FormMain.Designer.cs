@@ -40,6 +40,7 @@
             this.WorkersToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.RequirementsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.ClientsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.запросыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.ContextMenuStripMain = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.FilesContextToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.ExitContextToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -56,7 +57,6 @@
             this.WorkersToolStripButton = new System.Windows.Forms.ToolStripButton();
             this.RequirementsToolStripButton = new System.Windows.Forms.ToolStripButton();
             this.ClientsToolStripButton = new System.Windows.Forms.ToolStripButton();
-            this.запросыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.MenuStripMain.SuspendLayout();
             this.ContextMenuStripMain.SuspendLayout();
             this.ToolStrip.SuspendLayout();
@@ -135,7 +135,7 @@
             this.WorkersToolStripMenuItem.Name = "WorkersToolStripMenuItem";
             this.WorkersToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Alt | System.Windows.Forms.Keys.D)));
             this.WorkersToolStripMenuItem.Size = new System.Drawing.Size(229, 26);
-            this.WorkersToolStripMenuItem.Text = "Работники";
+            this.WorkersToolStripMenuItem.Text = "Сотрудники";
             this.WorkersToolStripMenuItem.Click += new System.EventHandler(this.WorkersToolStripButton_Click);
             // 
             // RequirementsToolStripMenuItem
@@ -155,6 +155,13 @@
             this.ClientsToolStripMenuItem.Size = new System.Drawing.Size(229, 26);
             this.ClientsToolStripMenuItem.Text = "Клиенты";
             this.ClientsToolStripMenuItem.Click += new System.EventHandler(this.ClientsToolStripButton_Click);
+            // 
+            // запросыToolStripMenuItem
+            // 
+            this.запросыToolStripMenuItem.Name = "запросыToolStripMenuItem";
+            this.запросыToolStripMenuItem.Size = new System.Drawing.Size(229, 26);
+            this.запросыToolStripMenuItem.Text = "Запросы";
+            this.запросыToolStripMenuItem.Click += new System.EventHandler(this.запросыToolStripMenuItem_Click);
             // 
             // ContextMenuStripMain
             // 
@@ -314,13 +321,6 @@
             this.ClientsToolStripButton.Name = "ClientsToolStripButton";
             this.ClientsToolStripButton.Size = new System.Drawing.Size(29, 24);
             this.ClientsToolStripButton.Click += new System.EventHandler(this.ClientsToolStripButton_Click);
-            // 
-            // запросыToolStripMenuItem
-            // 
-            this.запросыToolStripMenuItem.Name = "запросыToolStripMenuItem";
-            this.запросыToolStripMenuItem.Size = new System.Drawing.Size(229, 26);
-            this.запросыToolStripMenuItem.Text = "Запросы";
-            this.запросыToolStripMenuItem.Click += new System.EventHandler(this.запросыToolStripMenuItem_Click);
             // 
             // FormMain
             // 

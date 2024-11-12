@@ -201,7 +201,7 @@
             this.требованияBindingNavigator.MovePreviousItem = this.bindingNavigatorMovePreviousItem;
             this.требованияBindingNavigator.Name = "требованияBindingNavigator";
             this.требованияBindingNavigator.PositionItem = this.bindingNavigatorPositionItem;
-            this.требованияBindingNavigator.Size = new System.Drawing.Size(800, 27);
+            this.требованияBindingNavigator.Size = new System.Drawing.Size(506, 27);
             this.требованияBindingNavigator.TabIndex = 0;
             this.требованияBindingNavigator.Text = "bindingNavigator1";
             // 
@@ -385,7 +385,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(506, 277);
             this.Controls.Add(районLabel1);
             this.Controls.Add(this.районComboBox);
             this.Controls.Add(this.BuyerButton);
@@ -405,7 +405,7 @@
             this.Controls.Add(this.iD_покупателяTextBox);
             this.Controls.Add(this.требованияBindingNavigator);
             this.Name = "FormRequirementsList";
-            this.Text = "FormRequirementsList";
+            this.Text = "Требования";
             this.Load += new System.EventHandler(this.FormRequirementsList_Load);
             this.Shown += new System.EventHandler(this.FormPremisesList_Shown);
             ((System.ComponentModel.ISupportInitialize)(this.realEstateSaleDataSet)).EndInit();

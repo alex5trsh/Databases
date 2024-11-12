@@ -92,19 +92,19 @@ namespace Databases
 
         private void buttonOwner_Click(object sender, EventArgs e)
         {
-            int id = -1;
-            if (((DataRowView)premisesBindingSource.Current)["ID владельца"].ToString() != "")
-            {
-                id = (int)(((DataRowView)premisesBindingSource.Current)["ID владельца"]);
-            }
-            id = FormClientsList1.ClientsForm.ShowSelectForm(id);
-            if (id >= 0)
-            {
-                MessageBox.Show(id.ToString());
-                ((DataRowView)premisesBindingSource.Current)["ID владельца"] = id;
-                premisesBindingSource.EndEdit();
-                клиентыTableAdapter.Fill(this.realEststeDaleDataSet.Клиенты);
-            }
+            //int id = -1;
+            //if (((DataRowView)premisesBindingSource.Current)["ID владельца"].ToString() != "")
+            //{
+            //    id = (int)(((DataRowView)premisesBindingSource.Current)["ID владельца"]);
+            //}
+            //id = FormClientsList1.ClientsForm.ShowSelectForm(id);
+            //if (id >= 0)
+            //{
+            //    MessageBox.Show(id.ToString());
+            //    ((DataRowView)premisesBindingSource.Current)["ID владельца"] = id;
+            //    premisesBindingSource.EndEdit();
+            //    клиентыTableAdapter.Fill(this.realEststeDaleDataSet.Клиенты);
+            //}
         }
 
         int idCurrent = -1;

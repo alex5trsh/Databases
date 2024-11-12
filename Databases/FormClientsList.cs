@@ -42,11 +42,9 @@ namespace Databases
 
         private void клиентыBindingNavigatorSaveItem_Click(object sender, EventArgs e)
         {
-
-            this.Validate();
-            this.клиентыBindingSource.EndEdit();
-            this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
-
+                this.Validate();
+                this.клиентыBindingSource.EndEdit();
+                this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
         }
 
         string GetSelectedFieldName()

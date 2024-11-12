@@ -30,7 +30,7 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormClientsList));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             this.realEstateSaleDataSet = new Databases.realEstateSaleDataSet();
             this.клиентыBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.клиентыTableAdapter = new Databases.realEstateSaleDataSetTableAdapters.КлиентыTableAdapter();
@@ -120,7 +120,7 @@
             this.клиентыBindingNavigator.MovePreviousItem = this.bindingNavigatorMovePreviousItem;
             this.клиентыBindingNavigator.Name = "клиентыBindingNavigator";
             this.клиентыBindingNavigator.PositionItem = this.bindingNavigatorPositionItem;
-            this.клиентыBindingNavigator.Size = new System.Drawing.Size(800, 27);
+            this.клиентыBindingNavigator.Size = new System.Drawing.Size(805, 27);
             this.клиентыBindingNavigator.TabIndex = 0;
             this.клиентыBindingNavigator.Text = "bindingNavigator1";
             // 
@@ -227,24 +227,22 @@
             // 
             // toolStripButtonFind
             // 
-            this.toolStripButtonFind.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
             this.toolStripButtonFind.Image = global::Databases.Properties.Resources.Search_icon_24_png;
             this.toolStripButtonFind.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.toolStripButtonFind.ImageTransparentColor = System.Drawing.Color.Magenta;
             this.toolStripButtonFind.Name = "toolStripButtonFind";
-            this.toolStripButtonFind.Size = new System.Drawing.Size(29, 24);
+            this.toolStripButtonFind.Size = new System.Drawing.Size(76, 24);
             this.toolStripButtonFind.Text = "Поиск";
             this.toolStripButtonFind.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.toolStripButtonFind.Click += new System.EventHandler(this.toolStripButtonFind_Click);
             // 
             // toolStripButtonOK
             // 
-            this.toolStripButtonOK.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
             this.toolStripButtonOK.Image = global::Databases.Properties.Resources.ОК_icon_50_png;
             this.toolStripButtonOK.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.toolStripButtonOK.ImageTransparentColor = System.Drawing.Color.Magenta;
             this.toolStripButtonOK.Name = "toolStripButtonOK";
-            this.toolStripButtonOK.Size = new System.Drawing.Size(29, 24);
+            this.toolStripButtonOK.Size = new System.Drawing.Size(93, 24);
             this.toolStripButtonOK.Text = "Выбрать";
             this.toolStripButtonOK.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.toolStripButtonOK.Click += new System.EventHandler(this.toolStripButtonOK_Click);
@@ -266,7 +264,7 @@
             this.ClientsDataGridView.Name = "ClientsDataGridView";
             this.ClientsDataGridView.RowHeadersWidth = 51;
             this.ClientsDataGridView.RowTemplate.Height = 24;
-            this.ClientsDataGridView.Size = new System.Drawing.Size(800, 423);
+            this.ClientsDataGridView.Size = new System.Drawing.Size(805, 423);
             this.ClientsDataGridView.TabIndex = 1;
             // 
             // dataGridViewTextBoxColumn1
@@ -297,9 +295,9 @@
             // dataGridViewTextBoxColumn4
             // 
             this.dataGridViewTextBoxColumn4.DataPropertyName = "Дата выдачи паспорта";
-            dataGridViewCellStyle4.Format = "d";
-            dataGridViewCellStyle4.NullValue = null;
-            this.dataGridViewTextBoxColumn4.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle2.Format = "d";
+            dataGridViewCellStyle2.NullValue = null;
+            this.dataGridViewTextBoxColumn4.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridViewTextBoxColumn4.HeaderText = "Дата выдачи паспорта";
             this.dataGridViewTextBoxColumn4.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
@@ -324,7 +322,7 @@
             // checkBoxFind
             // 
             this.checkBoxFind.AutoSize = true;
-            this.checkBoxFind.Location = new System.Drawing.Point(608, 7);
+            this.checkBoxFind.Location = new System.Drawing.Point(615, 7);
             this.checkBoxFind.Name = "checkBoxFind";
             this.checkBoxFind.Size = new System.Drawing.Size(78, 20);
             this.checkBoxFind.TabIndex = 14;
@@ -336,12 +334,12 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(805, 450);
             this.Controls.Add(this.checkBoxFind);
             this.Controls.Add(this.ClientsDataGridView);
             this.Controls.Add(this.клиентыBindingNavigator);
             this.Name = "FormClientsList";
-            this.Text = "FormClientsList";
+            this.Text = "Клиенты";
             this.Load += new System.EventHandler(this.FormClientsList_Load);
             this.Shown += new System.EventHandler(this.FormClientsList_Shown);
             ((System.ComponentModel.ISupportInitialize)(this.realEstateSaleDataSet)).EndInit();

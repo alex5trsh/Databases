@@ -85,17 +85,17 @@ namespace Databases
                 помещенияTableAdapter.Fill(this.realEststeDaleDataSet.Помещения);
             }
 
-            if (String.Compare(GetSelectedFieldName(), "О требованиях", false) == 0)
-            {
-                int idRequirementsCurrent = -1;
-                int.TryParse((((DataRowView)продажиBindingSource.Current)["ID требований"]).ToString(), out idRequirementsCurrent);
-                int idRequirement = FormRequirementsList1.RequirementsForm.ShowSelectForm(idRequirementsCurrent);
-                MessageBox.Show("ID требований=" + idRequirementsCurrent.ToString());
-                ((DataRowView)продажиBindingSource.Current)["ID требований"] = idRequirement;
-                продажиBindingSource.EndEdit();
-                продажиTableAdapter.Update(this.realEststeDaleDataSet);
-                требованияTableAdapter.Fill(this.realEststeDaleDataSet.Требования);
-            }
+            //if (String.Compare(GetSelectedFieldName(), "О требованиях", false) == 0)
+            //{
+            //    int idRequirementsCurrent = -1;
+            //    int.TryParse((((DataRowView)продажиBindingSource.Current)["ID требований"]).ToString(), out idRequirementsCurrent);
+            //    //int idRequirement = FormRequirementsList1.RequirementsForm.ShowSelectForm(idRequirementsCurrent);
+            //    MessageBox.Show("ID требований=" + idRequirementsCurrent.ToString());
+            //    ((DataRowView)продажиBindingSource.Current)["ID требований"] = idRequirement;
+            //    продажиBindingSource.EndEdit();
+            //    продажиTableAdapter.Update(this.realEststeDaleDataSet);
+            //    требованияTableAdapter.Fill(this.realEststeDaleDataSet.Требования);
+            //}
         }
 
     }

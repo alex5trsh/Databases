@@ -47,7 +47,7 @@ namespace Databases
             //Создаем объект connection класса SqlConnection для соединения с БД
             //CafeConnectionString – строка описания соединения с источником данных
             SqlConnection connection = new
-            SqlConnection(Properties.Settings.Default.realEststeDaleConnectionString);
+            SqlConnection(Properties.Settings.Default.realEstateSaleConnectionString);
             //Создаем объект command для SQL команды
             SqlCommand command = connection.CreateCommand();
             //Заносим текст SQL запроса через параметр sqlSelect
@@ -70,7 +70,7 @@ namespace Databases
 
         private void radioButtonRequirements_CheckedChanged(object sender, EventArgs e)
         {
-            dataGridViewSelect.DataSource = FillDataGridView(@"SELECT [ID требований], Район+' - '+CAST (Этаж AS nvarchar(5))+' этаж - '
+            dataGridViewSelect.DataSource = FillDataGridView(@"SELECT [ID требования], Район+' - '+CAST (Этаж AS nvarchar(5))+' этаж - '
 +CAST (Площадь AS nvarchar(5))+' кв. м.- '+CAST ([Количество комнат] AS nvarchar(5))+' к.' AS Подробнее, Цена AS [Текущая цена],
 CAST(Цена*1.2 AS decimal) AS [Повышение цены на 20%],[ID покупателя] 
 FROM Требования");
@@ -79,10 +79,10 @@ FROM Требования");
 
         private void radioButtonSales_CheckedChanged(object sender, EventArgs e)
         {
-            dataGridViewSelect.DataSource = FillDataGridView(@"SELECT [ID продажи], Персонал.[ID персонала], ФИО,
+            dataGridViewSelect.DataSource = FillDataGridView(@"SELECT [ID продажи], Сотрудники.[ID сотрудника], ФИО,
 Должность,  [ID помещения], Цена
-FROM Продажи, Персонал 
-WHERE Продажи.[ID персонала] =Персонал.[ID персонала]");
+FROM Продажи, Сотрудники 
+WHERE Продажи.[ID сотрудника] =Сотрудники.[ID сотрудника]");
         }
 
         private void buttonF_select_Click(object sender, EventArgs e)
@@ -104,24 +104,24 @@ WHERE Продажи.[ID персонала] =Персонал.[ID персон�
             string sqlSelect = "";
             if (radioButtonDet_Sales.Checked)
             {
-                sqlSelect = @"SELECT Персонал.[ID персонала], ФИО, Район, CAST(Sum(Цена*0.04) AS decimal(16,2)) AS Прибыль
-FROM Персонал INNER JOIN Продажи ON
-Персонал.[ID персонала]=Продажи.[ID персонала]
+                sqlSelect = @"SELECT Сотрудники.[ID сотрудника], ФИО, Район, CAST(Sum(Цена*0.04) AS decimal(16,2)) AS Прибыль
+FROM Сотрудники INNER JOIN Продажи ON
+Сотрудники.[ID сотрудника]=Продажи.[ID сотрудника]
 INNER JOIN Помещения ON
 Продажи.[ID помещения]=Помещения.[ID помещения]
 AND ФИО LIKE @full_name
-GROUP BY Персонал.[ID персонала], ФИО, Район";
+GROUP BY Сотрудники.[ID сотрудника], ФИО, Район";
             }
             else
 if (radioButtonDet_Type.Checked)
             {
-                sqlSelect = @"SELECT Персонал.[ID персонала], ФИО, Этаж, CAST(Sum(Цена*0.04) AS decimal(16,2)) AS Прибыль
-FROM Персонал INNER JOIN Продажи ON
-Персонал.[ID персонала]=Продажи.[ID персонала]
+                sqlSelect = @"SELECT Сотрудники.[ID сотрудника], ФИО, Этаж, CAST(Sum(Цена*0.04) AS decimal(16,2)) AS Прибыль
+FROM Сотрудники INNER JOIN Продажи ON
+Сотрудники.[ID сотрудника]=Продажи.[ID сотрудника]
 INNER JOIN Помещения ON
 Продажи.[ID помещения]=Помещения.[ID помещения]
 AND ФИО LIKE @full_name
-GROUP BY Персонал.[ID персонала], ФИО, Этаж";
+GROUP BY Сотрудники.[ID сотрудника], ФИО, Этаж";
 
             }
             else

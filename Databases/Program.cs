@@ -16,7 +16,8 @@ namespace Databases
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FormMain());
+            FormAuthorization AForm=new FormAuthorization();
+            Application.Run(AForm);
         }
     }
 }

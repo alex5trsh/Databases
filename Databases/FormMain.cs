@@ -65,8 +65,8 @@ namespace Databases
 
         private void запросыToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            //FormSQL.SQLForm.ShowForm();
-            Form1.Formfirst.ShowForm();
+            FormSQL.SQLForm.ShowForm();
+            //Form1.Formfirst.ShowForm();
         }
     }
 }

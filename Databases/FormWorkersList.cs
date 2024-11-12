@@ -22,7 +22,6 @@ namespace Databases
             this.Validate();
             this.сотрудникиBindingSource.EndEdit();
             this.tableAdapterManager.UpdateAll(this.realEstateSaleDataSet);
-
         }
 
         private void FormWorkersList_Load(object sender, EventArgs e)
